@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\bin\Debug\net8.0\File\pokemons.csv
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\bin\Debug\net8.0\EFCS_ETU.exe
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\bin\Debug\net8.0\EFCS_ETU.deps.json
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\bin\Debug\net8.0\EFCS_ETU.runtimeconfig.json
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\bin\Debug\net8.0\EFCS_ETU.dll
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\bin\Debug\net8.0\EFCS_ETU.pdb
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\EFCS_ETU.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\EFCS_ETU.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\EFCS_ETU.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\EFCS_ETU.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\EFCS_ETU.dll
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\refint\EFCS_ETU.dll
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\EFCS_ETU.pdb
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\EFCS_ETU.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Documents\Cegep Session automne 2025\Intro Programmation\EFCS_ETU\EFCS_ETU\EFCS_ETU\obj\Debug\net8.0\ref\EFCS_ETU.dll
